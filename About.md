@@ -14,6 +14,8 @@
 
 有时候动画效果使显示出现问题。
 
+通知变化后，还需要手动检查变化情况&内容。
+
 # 一些当时用的网页(现在可能变了)
 
 本科教务   http://jw.nju.edu.cn/allContentList.aspx?MType=PX-WZSY-ZXTZ
