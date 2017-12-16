@@ -24,3 +24,6 @@
 
 体育部     http://tyb.nju.edu.cn/list.asp?class=1
 
+登陆系统   http://p.nju.edu.cn/portal_io/proxy/notice
+
+
